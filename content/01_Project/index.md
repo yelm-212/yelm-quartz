@@ -6,9 +6,10 @@ tags:
   - explanation
 ---
 
-**Projects** represent short-term efforts in your work or life that you're working on now. 
+**Projects** represent short-term efforts in your work or life that you're working on now.
 
 They are defined by:
+
 - A specific goal
 - A deadline
 
